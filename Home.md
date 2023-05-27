@@ -1,10 +1,10 @@
 Scientific Communication Project Wiki
 
-Introduction
+**Introduction**
 
 This repository contains code demonstrating the implementation of linear regression analysis. Linear regression is a statistical technique used to model the relationship between variables and make predictions based on observed data. The code provided here showcases various steps involved in linear regression, such as data generation, error calculation, visualization, and gradient descent optimization.
 
-Getting Started
+**Getting Started**
 
 To use this code, follow these steps:
 
@@ -14,7 +14,7 @@ Install the required libraries (NumPy, matplotlib).
 
 Open the code in your preferred programming environment.
 
-Code Explanation
+**Code Explanation**
 
 Data Generation
 
@@ -52,15 +52,15 @@ Making data-driven decisions and recommendations.
 
 
 
-Contributions
+**Contributions**
 
 Contributions to this code repository and its associated wiki are welcome. Feel free to suggest improvements, report issues, or contribute enhancements to the code or the documentation.
 
-License
+**License**
 
 This code is provided under the . Please refer to the license file for more details.
 
-Contact
+**Contact**
 For any inquiries or further information, please contact Pau Garriga at pau.garriga01@estudiant.upf.edu.
 
 
