@@ -58,7 +58,7 @@ Contributions to this code repository and its associated wiki are welcome. Feel 
 
 **License**
 
-This code is provided under the . Please refer to the license file for more details.
+This code is provided under the GNU license. Please refer to the license file for more details.
 
 **Contact**
 For any inquiries or further information, please contact Pau Garriga at pau.garriga01@estudiant.upf.edu.
